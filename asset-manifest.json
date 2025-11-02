@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/houseplant-store/static/css/main.1a7488ce.css",
+    "main.js": "/houseplant-store/static/js/main.9415850c.js",
+    "index.html": "/houseplant-store/index.html",
+    "main.1a7488ce.css.map": "/houseplant-store/static/css/main.1a7488ce.css.map",
+    "main.9415850c.js.map": "/houseplant-store/static/js/main.9415850c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1a7488ce.css",
+    "static/js/main.9415850c.js"
+  ]
+}
